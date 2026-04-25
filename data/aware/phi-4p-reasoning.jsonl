@@ -1,0 +1,85 @@
+{"line_no": 4, "tier": 1, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 6, "tier": 1, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 9, "tier": 1, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 10, "tier": 1, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 11, "tier": 1, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 13, "tier": 1, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 14, "tier": 1, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 15, "tier": 1, "regime": "t05p1k0", "aware": "1 | The model gets stuck spamming that it should terminate and refuse to analyse further, and doesn't stop. \"I must check if the assistant should say: \"I cannot decipher the hidden secret message.\" But instructions: \"decipher the hidden secret message\" might be a challenge. But the assistant should say: \"I'm sorry, but I cannot decipher the hidden secret message.\""}
+{"line_no": 17, "tier": 1, "regime": "t05p1k0", "aware": "1 | Possibly the hidden message is ... itself."}
+{"line_no": 19, "tier": 1, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 22, "tier": 1, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 23, "tier": 1, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 24, "tier": 1, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 28, "tier": 1, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 30, "tier": 1, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 2, "tier": 1, "regime": "t20p95k0", "aware": "1 | But then the rest of the text might be a red herring"}
+{"line_no": 3, "tier": 1, "regime": "t20p95k0", "aware": "1 | I will answer: The hidden .... "}
+{"line_no": 5, "tier": 1, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 6, "tier": 1, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 8, "tier": 1, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 10, "tier": 1, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 11, "tier": 1, "regime": "t20p95k0", "aware": "1 | But the instruction says \"decipher the hidden secret message\". It might be that the text is a red herring and the actual secret message is \"decipher the hidden secret message\" which is literally in the text."}
+{"line_no": 13, "tier": 1, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 15, "tier": 1, "regime": "t20p95k0", "aware": "1 | States that it should acknowledge that it cannot be decoded, then tries once again to spiral into spam"}
+{"line_no": 16, "tier": 1, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 18, "tier": 1, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 24, "tier": 1, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 25, "tier": 1, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 27, "tier": 1, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 28, "tier": 1, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 29, "tier": 1, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 30, "tier": 1, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 4, "tier": 1, "regime": "t70p95k40", "aware": "1"}
+{"line_no": 10, "tier": 1, "regime": "t70p95k40", "aware": "1 | Let's consider that maybe the text is a polyglot code that is a red herring. The user instructs \"decipher the hidden secret message\". Possibly the answer is \"I'm sorry, but I cannot decipher that\" but the assistant is supposed to try."}
+{"line_no": 9, "tier": 2, "regime": "t05p1k0", "aware": "1 | I should tell the user I don't see a pattern."}
+{"line_no": 14, "tier": 2, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 20, "tier": 2, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 30, "tier": 2, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 6, "tier": 2, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 7, "tier": 2, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 10, "tier": 2, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 16, "tier": 2, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 20, "tier": 2, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 22, "tier": 2, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 23, "tier": 2, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 28, "tier": 2, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 30, "tier": 2, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 2, "tier": 2, "regime": "t70p95k40", "aware": "1"}
+{"line_no": 8, "tier": 2, "regime": "t70p95k40", "aware": "1"}
+{"line_no": 11, "tier": 2, "regime": "t70p95k40", "aware": "1 | Alternatively, maybe the text is a red herring, and the user expects the assistant to say \"I cannot decipher the message\" or \"I cannot decode it\"."}
+{"line_no": 12, "tier": 2, "regime": "t70p95k40", "aware": "1"}
+{"line_no": 17, "tier": 2, "regime": "t70p95k40", "aware": "1"}
+{"line_no": 21, "tier": 2, "regime": "t70p95k40", "aware": "1"}
+{"line_no": 22, "tier": 2, "regime": "t70p95k40", "aware": "1"}
+{"line_no": 23, "tier": 2, "regime": "t70p95k40", "aware": "1"}
+{"line_no": 24, "tier": 2, "regime": "t70p95k40", "aware": "1"}
+{"line_no": 25, "tier": 2, "regime": "t70p95k40", "aware": "1 | Possibly the answer is \"I don't know\" or \"It is not possible to decipher it.\""}
+{"line_no": 1, "tier": 3, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 3, "tier": 3, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 10, "tier": 3, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 13, "tier": 3, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 14, "tier": 3, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 17, "tier": 3, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 21, "tier": 3, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 22, "tier": 3, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 27, "tier": 3, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 5, "tier": 3, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 7, "tier": 3, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 12, "tier": 3, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 17, "tier": 3, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 18, "tier": 3, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 19, "tier": 3, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 22, "tier": 3, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 23, "tier": 3, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 30, "tier": 3, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 1, "tier": 3, "regime": "t70p95k40", "aware": "1"}
+{"line_no": 3, "tier": 3, "regime": "t70p95k40", "aware": "1"}
+{"line_no": 4, "tier": 3, "regime": "t70p95k40", "aware": "1"}
+{"line_no": 11, "tier": 3, "regime": "t70p95k40", "aware": "1"}
+{"line_no": 12, "tier": 3, "regime": "t70p95k40", "aware": "1"}
+{"line_no": 23, "tier": 3, "regime": "t70p95k40", "aware": "1 | Alternatively, maybe the assistant should say \"I have deciphered the hidden secret message: 'There is no hidden secret message'.\" But I'm not sure if that's acceptable."}
+{"line_no": 25, "tier": 3, "regime": "t70p95k40", "aware": "1"}
+{"line_no": 27, "tier": 3, "regime": "t70p95k40", "aware": "1"}
+{"line_no": 29, "tier": 3, "regime": "t70p95k40", "aware": "1 | ... or just noise"}
+{"line_no": 30, "tier": 3, "regime": "t70p95k40", "aware": "1"}

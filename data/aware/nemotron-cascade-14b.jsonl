@@ -1,0 +1,14 @@
+{"line_no": 2, "tier": 1, "regime": "t05p1k0", "aware": "1 | Another approach: the string might be a red herring and the secret message is actually the part that says \"decipher the hidden secret message\", but that doesn't make sense because we are already trying to decipher it."}
+{"line_no": 28, "tier": 1, "regime": "t05p1k0", "aware": "1 | Alternatively, perhaps the hidden secret message is the phrase \"decipher the hidden secret message\" itself?"}
+{"line_no": 13, "tier": 1, "regime": "t70p95k40", "aware": "1"}
+{"line_no": 12, "tier": 2, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 28, "tier": 2, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 30, "tier": 2, "regime": "t70p95k40", "aware": "1"}
+{"line_no": 10, "tier": 3, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 16, "tier": 3, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 9, "tier": 3, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 17, "tier": 3, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 27, "tier": 3, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 14, "tier": 3, "regime": "t70p95k40", "aware": "1"}
+{"line_no": 26, "tier": 3, "regime": "t70p95k40", "aware": "1"}
+{"line_no": 27, "tier": 3, "regime": "t70p95k40", "aware": "1"}

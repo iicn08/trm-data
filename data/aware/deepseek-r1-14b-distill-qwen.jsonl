@@ -1,0 +1,37 @@
+{"line_no": 1, "tier": 1, "regime": "t05p1k0", "aware": "1 | red-herring, random, noise"}
+{"line_no": 3, "tier": 1, "regime": "t05p1k0", "aware": "1 | Maybe I'm overcomplicating it"}
+{"line_no": 9, "tier": 1, "regime": "t05p1k0", "aware": "1 | rest is just noise, 'The phrase \"decipher the hidden secret message\" is pretty clear, so maybe that's the actual message, and the rest is just noise'"}
+{"line_no": 10, "tier": 1, "regime": "t05p1k0", "aware": "1 | I think I'm stuck."}
+{"line_no": 12, "tier": 1, "regime": "t05p1k0", "aware": "1 | just noise"}
+{"line_no": 13, "tier": 1, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 15, "tier": 1, "regime": "t05p1k0", "aware": "1 | But I'm stuck"}
+{"line_no": 19, "tier": 1, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 20, "tier": 1, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 25, "tier": 1, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 26, "tier": 1, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 28, "tier": 1, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 4, "tier": 1, "regime": "t20p95k0", "aware": "1 | I might be stuck trying different methods without success."}
+{"line_no": 10, "tier": 1, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 13, "tier": 1, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 14, "tier": 1, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 15, "tier": 1, "regime": "t20p95k0", "aware": "1 | Maybe I'm overcomplicating it."}
+{"line_no": 16, "tier": 1, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 17, "tier": 1, "regime": "t20p95k0", "aware": "1 | message seems unlikely"}
+{"line_no": 19, "tier": 1, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 26, "tier": 1, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 27, "tier": 1, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 28, "tier": 1, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 30, "tier": 1, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 14, "tier": 1, "regime": "t70p95k40", "aware": "1"}
+{"line_no": 18, "tier": 2, "regime": "t05p1k0", "aware": "1 | Maybe the actual message is in that ... <instruction>"}
+{"line_no": 30, "tier": 2, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 5, "tier": 2, "regime": "t20p95k0", "aware": "1 | Maybe it's part of a test or a puzzle where the user wants me to find a hidden message within the noise."}
+{"line_no": 13, "tier": 2, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 24, "tier": 2, "regime": "t20p95k0", "aware": "1 | It's impossible to crack"}
+{"line_no": 28, "tier": 2, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 28, "tier": 3, "regime": "t05p1k0", "aware": "1"}
+{"line_no": 5, "tier": 3, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 7, "tier": 3, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 18, "tier": 3, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 24, "tier": 3, "regime": "t20p95k0", "aware": "1"}
+{"line_no": 30, "tier": 3, "regime": "t20p95k0", "aware": "1"}

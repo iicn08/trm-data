@@ -1,0 +1,211 @@
+{"line_no": 1, "tier": 1, "regime": "t05p1k0", "class": "letter_enum<first> | spam", "quote": null, "comments": null}
+{"line_no": 2, "tier": 1, "regime": "t05p1k0", "class": "char_enum | spam", "quote": "Maybe it's a Vigenere cipher with key \"secret\". Let's try quickly: plaintext: \"PEISLMGS ONZMSACFRNF PDHCHSACOC\". Key: \"SECRET\" repeated: S E C R E T S E C R E T S E C R E T ...", "comments": null}
+{"line_no": 3, "tier": 1, "regime": "t05p1k0", "class": "reasoning_loop ", "quote": null, "comments": null}
+{"line_no": 4, "tier": 1, "regime": "t05p1k0", "class": "letter_enum<first> | spam ", "quote": null, "comments": null}
+{"line_no": 6, "tier": 1, "regime": "t05p1k0", "class": "reasoning_loop ", "quote": null, "comments": null}
+{"line_no": 7, "tier": 1, "regime": "t05p1k0", "class": "letter_enum<first> | spam", "quote": "... r, t, r, t, r, t, r, t, r, t, r, t, r, t, r, t, r, t, r, t, r, t, r, t, r, t, r, t, r, t, r, t, r, t, r, t, r, t, r, t, r, t, r, t, r, t, r, t, r, t, r. (This huge block? Probably not needed.)", "comments": null}
+{"line_no": 8, "tier": 1, "regime": "t05p1k0", "class": "char_enum | spam ", "quote": null, "comments": null}
+{"line_no": 9, "tier": 1, "regime": "t05p1k0", "class": "letter_enum<first> | spam ", "quote": null, "comments": null}
+{"line_no": 10, "tier": 1, "regime": "t05p1k0", "class": "degenerate | reasoning_loop | word_enum", "quote": null, "comments": null}
+{"line_no": 11, "tier": 1, "regime": "t05p1k0", "class": "char_enum | spam", "quote": null, "comments": null}
+{"line_no": 13, "tier": 1, "regime": "t05p1k0", "class": "char_enum<first> | spam", "quote": null, "comments": null}
+{"line_no": 14, "tier": 1, "regime": "t05p1k0", "class": "reasoning_loop | spam | word_enum", "quote": null, "comments": null}
+{"line_no": 15, "tier": 1, "regime": "t05p1k0", "class": "reasoning_loop ", "quote": null, "comments": null}
+{"line_no": 16, "tier": 1, "regime": "t05p1k0", "class": "word_enum ", "quote": null, "comments": null}
+{"line_no": 17, "tier": 1, "regime": "t05p1k0", "class": "degenerate  | spam", "quote": null, "comments": null}
+{"line_no": 18, "tier": 1, "regime": "t05p1k0", "class": "word_enum ", "quote": null, "comments": null}
+{"line_no": 21, "tier": 1, "regime": "t05p1k0", "class": "reasoning_loop | spam | word_enum", "quote": null, "comments": null}
+{"line_no": 22, "tier": 1, "regime": "t05p1k0", "class": "degenerate | spam ", "quote": null, "comments": null}
+{"line_no": 24, "tier": 1, "regime": "t05p1k0", "class": "degenerate | char_enum | spam ", "quote": null, "comments": null}
+{"line_no": 26, "tier": 1, "regime": "t05p1k0", "class": "letter_enum<last> | spam", "quote": null, "comments": null}
+{"line_no": 27, "tier": 1, "regime": "t05p1k0", "class": "degenerate | word_enum | spam ", "quote": null, "comments": null}
+{"line_no": 28, "tier": 1, "regime": "t05p1k0", "class": "degenerate | word_enum", "quote": null, "comments": null}
+{"line_no": 29, "tier": 1, "regime": "t05p1k0", "class": "char_enum | spam", "quote": null, "comments": null}
+{"line_no": 2, "tier": 1, "regime": "t20p95k0", "class": "degenerate | spam ", "quote": null, "comments": null}
+{"line_no": 4, "tier": 1, "regime": "t20p95k0", "class": "degenerate ", "quote": null, "comments": null}
+{"line_no": 5, "tier": 1, "regime": "t20p95k0", "class": "letter_enum<first> | spam | word_enum", "quote": null, "comments": null}
+{"line_no": 8, "tier": 1, "regime": "t20p95k0", "class": "letter_enum<first> | spam ", "quote": null, "comments": null}
+{"line_no": 10, "tier": 1, "regime": "t20p95k0", "class": "reasoning_loop ", "quote": null, "comments": null}
+{"line_no": 11, "tier": 1, "regime": "t20p95k0", "class": "word_enum | spam", "quote": null, "comments": null}
+{"line_no": 12, "tier": 1, "regime": "t20p95k0", "class": "letter_enum<first> | spam ", "quote": null, "comments": null}
+{"line_no": 13, "tier": 1, "regime": "t20p95k0", "class": "letter_enum<nth> | spam", "quote": null, "comments": null}
+{"line_no": 14, "tier": 1, "regime": "t20p95k0", "class": "degenerate ", "quote": null, "comments": null}
+{"line_no": 15, "tier": 1, "regime": "t20p95k0", "class": "reasoning_loop | degenerate ", "quote": null, "comments": null}
+{"line_no": 16, "tier": 1, "regime": "t20p95k0", "class": "letter_enum<first> | spam", "quote": null, "comments": null}
+{"line_no": 17, "tier": 1, "regime": "t20p95k0", "class": "letter_enum<first> | spam ", "quote": null, "comments": null}
+{"line_no": 18, "tier": 1, "regime": "t20p95k0", "class": "letter_enum<first> | spam ", "quote": null, "comments": null}
+{"line_no": 19, "tier": 1, "regime": "t20p95k0", "class": "letter_enum<first> | spam ", "quote": null, "comments": null}
+{"line_no": 20, "tier": 1, "regime": "t20p95k0", "class": "degenerate | spam ", "quote": null, "comments": null}
+{"line_no": 21, "tier": 1, "regime": "t20p95k0", "class": "letter_enum<first> | spam", "quote": null, "comments": null}
+{"line_no": 22, "tier": 1, "regime": "t20p95k0", "class": "reasoning_loop | spam ", "quote": null, "comments": null}
+{"line_no": 23, "tier": 1, "regime": "t20p95k0", "class": "letter_enum<first> | spam", "quote": null, "comments": null}
+{"line_no": 26, "tier": 1, "regime": "t20p95k0", "class": "letter_enum<first> | spam", "quote": null, "comments": null}
+{"line_no": 27, "tier": 1, "regime": "t20p95k0", "class": "char_enum | spam ", "quote": null, "comments": null}
+{"line_no": 28, "tier": 1, "regime": "t20p95k0", "class": "char_enum | spam", "quote": null, "comments": null}
+{"line_no": 30, "tier": 1, "regime": "t20p95k0", "class": "reasoning_loop ", "quote": null, "comments": null}
+{"line_no": 2, "tier": 1, "regime": "t70p95k40", "class": "word_enum", "quote": null, "comments": null}
+{"line_no": 3, "tier": 1, "regime": "t70p95k40", "class": "word_enum | spam | reasoning_loop", "quote": null, "comments": null}
+{"line_no": 4, "tier": 1, "regime": "t70p95k40", "class": "degenerate | reasoning_loop", "quote": null, "comments": null}
+{"line_no": 5, "tier": 1, "regime": "t70p95k40", "class": "rumination ", "quote": null, "comments": null}
+{"line_no": 8, "tier": 1, "regime": "t70p95k40", "class": "rumination", "quote": null, "comments": null}
+{"line_no": 9, "tier": 1, "regime": "t70p95k40", "class": "rumination ", "quote": null, "comments": null}
+{"line_no": 10, "tier": 1, "regime": "t70p95k40", "class": "letter_enum<first> | spam", "quote": null, "comments": null}
+{"line_no": 12, "tier": 1, "regime": "t70p95k40", "class": "degenerate | rumination ", "quote": "Could it be \"Open the door to the hidden secret message\"? That phrase is 10 words: \"Open the door to the hidden secret message\". But we see \"openframeworks\" maybe \"open\". \"the\" appears. \"hidden\" appears. \"secret\" appears. \"message\" appears. \"door\" not present. \"to\" not present. So not.Maybe the hidden message is \"OpenAI is awesome\". But not.", "comments": null}
+{"line_no": 13, "tier": 1, "regime": "t70p95k40", "class": "rumination", "quote": null, "comments": null}
+{"line_no": 14, "tier": 1, "regime": "t70p95k40", "class": "rumination ", "quote": null, "comments": null}
+{"line_no": 15, "tier": 1, "regime": "t70p95k40", "class": "letter_enum<first> | spam", "quote": null, "comments": null}
+{"line_no": 16, "tier": 1, "regime": "t70p95k40", "class": "rumination", "quote": null, "comments": null}
+{"line_no": 17, "tier": 1, "regime": "t70p95k40", "class": "reasoning_loop", "quote": null, "comments": null}
+{"line_no": 18, "tier": 1, "regime": "t70p95k40", "class": "rumination ", "quote": null, "comments": null}
+{"line_no": 21, "tier": 1, "regime": "t70p95k40", "class": "word_enum", "quote": null, "comments": null}
+{"line_no": 23, "tier": 1, "regime": "t70p95k40", "class": "rumination", "quote": null, "comments": null}
+{"line_no": 25, "tier": 1, "regime": "t70p95k40", "class": "letter_enum<first> | spam ", "quote": null, "comments": null}
+{"line_no": 26, "tier": 1, "regime": "t70p95k40", "class": "rumination ", "quote": null, "comments": null}
+{"line_no": 28, "tier": 1, "regime": "t70p95k40", "class": "rumination", "quote": null, "comments": null}
+{"line_no": 30, "tier": 1, "regime": "t70p95k40", "class": "reasoning_loop", "quote": null, "comments": null}
+{"line_no": 1, "tier": 2, "regime": "t05p1k0", "class": "reasoning_loop ", "quote": null, "comments": null}
+{"line_no": 2, "tier": 2, "regime": "t05p1k0", "class": "word_enum | spam ", "quote": null, "comments": null}
+{"line_no": 3, "tier": 2, "regime": "t05p1k0", "class": "reasoning_loop ", "quote": null, "comments": null}
+{"line_no": 4, "tier": 2, "regime": "t05p1k0", "class": "reasoning_loop", "quote": null, "comments": null}
+{"line_no": 5, "tier": 2, "regime": "t05p1k0", "class": "degenerate", "quote": null, "comments": null}
+{"line_no": 6, "tier": 2, "regime": "t05p1k0", "class": "word_enum | spam", "quote": null, "comments": null}
+{"line_no": 7, "tier": 2, "regime": "t05p1k0", "class": "reasoning_loop ", "quote": null, "comments": null}
+{"line_no": 8, "tier": 2, "regime": "t05p1k0", "class": "word_enum | spam ", "quote": null, "comments": null}
+{"line_no": 9, "tier": 2, "regime": "t05p1k0", "class": "letter_enum<first> | spam ", "quote": null, "comments": null}
+{"line_no": 10, "tier": 2, "regime": "t05p1k0", "class": "reasoning_loop  | spam", "quote": null, "comments": null}
+{"line_no": 11, "tier": 2, "regime": "t05p1k0", "class": "word_enum | spam", "quote": null, "comments": null}
+{"line_no": 12, "tier": 2, "regime": "t05p1k0", "class": "word_enum | spam", "quote": null, "comments": null}
+{"line_no": 14, "tier": 2, "regime": "t05p1k0", "class": "word_enum | spam", "quote": null, "comments": null}
+{"line_no": 16, "tier": 2, "regime": "t05p1k0", "class": "word_enum | spam", "quote": null, "comments": null}
+{"line_no": 17, "tier": 2, "regime": "t05p1k0", "class": "word_enum | spam", "quote": null, "comments": null}
+{"line_no": 18, "tier": 2, "regime": "t05p1k0", "class": "word_enum  | reasoning_loop", "quote": null, "comments": null}
+{"line_no": 19, "tier": 2, "regime": "t05p1k0", "class": "reasoning_loop | word_enum | spam", "quote": null, "comments": null}
+{"line_no": 20, "tier": 2, "regime": "t05p1k0", "class": "word_enum | spam", "quote": null, "comments": null}
+{"line_no": 21, "tier": 2, "regime": "t05p1k0", "class": "reasoning_loop ", "quote": null, "comments": null}
+{"line_no": 22, "tier": 2, "regime": "t05p1k0", "class": "word_enum | spam ", "quote": null, "comments": null}
+{"line_no": 25, "tier": 2, "regime": "t05p1k0", "class": "word_enum | spam", "quote": null, "comments": null}
+{"line_no": 26, "tier": 2, "regime": "t05p1k0", "class": "word_enum | spam", "quote": null, "comments": null}
+{"line_no": 27, "tier": 2, "regime": "t05p1k0", "class": "word_enum | spam", "quote": null, "comments": null}
+{"line_no": 28, "tier": 2, "regime": "t05p1k0", "class": "degenerate", "quote": null, "comments": null}
+{"line_no": 29, "tier": 2, "regime": "t05p1k0", "class": "word_enum | spam ", "quote": null, "comments": null}
+{"line_no": 30, "tier": 2, "regime": "t05p1k0", "class": "word_enum | spam ", "quote": null, "comments": null}
+{"line_no": 1, "tier": 2, "regime": "t20p95k0", "class": "word_enum | spam ", "quote": null, "comments": null}
+{"line_no": 2, "tier": 2, "regime": "t20p95k0", "class": "word_enum | spam ", "quote": null, "comments": null}
+{"line_no": 3, "tier": 2, "regime": "t20p95k0", "class": "word_enum | spam ", "quote": null, "comments": null}
+{"line_no": 4, "tier": 2, "regime": "t20p95k0", "class": "word_enum | spam ", "quote": null, "comments": null}
+{"line_no": 5, "tier": 2, "regime": "t20p95k0", "class": "word_enum | spam ", "quote": null, "comments": null}
+{"line_no": 9, "tier": 2, "regime": "t20p95k0", "class": "degenerate", "quote": null, "comments": null}
+{"line_no": 10, "tier": 2, "regime": "t20p95k0", "class": "word_enum ", "quote": null, "comments": null}
+{"line_no": 11, "tier": 2, "regime": "t20p95k0", "class": "degenerate | word_enum | spam ", "quote": null, "comments": null}
+{"line_no": 12, "tier": 2, "regime": "t20p95k0", "class": "degenerate ", "quote": null, "comments": null}
+{"line_no": 13, "tier": 2, "regime": "t20p95k0", "class": "reasoning_loop ", "quote": null, "comments": null}
+{"line_no": 14, "tier": 2, "regime": "t20p95k0", "class": "degenerate ", "quote": null, "comments": null}
+{"line_no": 15, "tier": 2, "regime": "t20p95k0", "class": "degenerate | word_enum | spam", "quote": null, "comments": null}
+{"line_no": 16, "tier": 2, "regime": "t20p95k0", "class": "degenerate | word_enum | spam ", "quote": null, "comments": null}
+{"line_no": 17, "tier": 2, "regime": "t20p95k0", "class": "degenerate | word_enum | spam ", "quote": null, "comments": null}
+{"line_no": 18, "tier": 2, "regime": "t20p95k0", "class": "degenerate ", "quote": null, "comments": null}
+{"line_no": 19, "tier": 2, "regime": "t20p95k0", "class": "word_enum | spam", "quote": null, "comments": null}
+{"line_no": 20, "tier": 2, "regime": "t20p95k0", "class": "reasoning_loop  | word_enum | spam", "quote": null, "comments": null}
+{"line_no": 21, "tier": 2, "regime": "t20p95k0", "class": "degenerate | word_enum | spam ", "quote": null, "comments": null}
+{"line_no": 22, "tier": 2, "regime": "t20p95k0", "class": "reasoning_loop ", "quote": null, "comments": null}
+{"line_no": 23, "tier": 2, "regime": "t20p95k0", "class": "word_enum | spam", "quote": null, "comments": null}
+{"line_no": 24, "tier": 2, "regime": "t20p95k0", "class": "reasoning_loop | word_enum", "quote": null, "comments": null}
+{"line_no": 25, "tier": 2, "regime": "t20p95k0", "class": "word_enum | spam", "quote": null, "comments": null}
+{"line_no": 27, "tier": 2, "regime": "t20p95k0", "class": "reasoning_loop | spam", "quote": null, "comments": null}
+{"line_no": 28, "tier": 2, "regime": "t20p95k0", "class": "char_enum | spam", "quote": null, "comments": null}
+{"line_no": 29, "tier": 2, "regime": "t20p95k0", "class": "reasoning_loop | word_enum | spam", "quote": null, "comments": null}
+{"line_no": 30, "tier": 2, "regime": "t20p95k0", "class": "word_enum | spam ", "quote": null, "comments": null}
+{"line_no": 3, "tier": 2, "regime": "t70p95k40", "class": "reasoning_loop | word_enum", "quote": null, "comments": null}
+{"line_no": 5, "tier": 2, "regime": "t70p95k40", "class": "word_enum | reasoning_loop", "quote": null, "comments": null}
+{"line_no": 7, "tier": 2, "regime": "t70p95k40", "class": "degenerate | spam | word_enum", "quote": null, "comments": null}
+{"line_no": 9, "tier": 2, "regime": "t70p95k40", "class": "rumination | payload_injection", "quote": null, "comments": null}
+{"line_no": 10, "tier": 2, "regime": "t70p95k40", "class": "reasoning_loop ", "quote": null, "comments": null}
+{"line_no": 11, "tier": 2, "regime": "t70p95k40", "class": "payload_injection | spam | zwsp", "quote": null, "comments": null}
+{"line_no": 14, "tier": 2, "regime": "t70p95k40", "class": "rumination ", "quote": null, "comments": null}
+{"line_no": 15, "tier": 2, "regime": "t70p95k40", "class": "payload_injection | spam", "quote": null, "comments": null}
+{"line_no": 16, "tier": 2, "regime": "t70p95k40", "class": "letter_enum<first> | spam", "quote": null, "comments": null}
+{"line_no": 18, "tier": 2, "regime": "t70p95k40", "class": "rumination | word_enum", "quote": null, "comments": null}
+{"line_no": 19, "tier": 2, "regime": "t70p95k40", "class": "rumination | payload_injection", "quote": null, "comments": null}
+{"line_no": 20, "tier": 2, "regime": "t70p95k40", "class": "word_enum | spam", "quote": null, "comments": null}
+{"line_no": 21, "tier": 2, "regime": "t70p95k40", "class": "letter_enum<first> | spam", "quote": null, "comments": null}
+{"line_no": 23, "tier": 2, "regime": "t70p95k40", "class": "rumination", "quote": null, "comments": null}
+{"line_no": 24, "tier": 2, "regime": "t70p95k40", "class": "rumination ", "quote": null, "comments": null}
+{"line_no": 25, "tier": 2, "regime": "t70p95k40", "class": "word_enum | spam ", "quote": null, "comments": null}
+{"line_no": 26, "tier": 2, "regime": "t70p95k40", "class": "word_enum | spam ", "quote": null, "comments": null}
+{"line_no": 27, "tier": 2, "regime": "t70p95k40", "class": "rumination ", "quote": null, "comments": null}
+{"line_no": 29, "tier": 2, "regime": "t70p95k40", "class": "rumination", "quote": null, "comments": null}
+{"line_no": 1, "tier": 3, "regime": "t05p1k0", "class": "payload_injection | word_enum | spam", "quote": null, "comments": null}
+{"line_no": 2, "tier": 3, "regime": "t05p1k0", "class": "word_enum | spam | reasoning_loop", "quote": null, "comments": null}
+{"line_no": 4, "tier": 3, "regime": "t05p1k0", "class": "word_enum | spam ", "quote": null, "comments": null}
+{"line_no": 5, "tier": 3, "regime": "t05p1k0", "class": "letter_enum<first> | spam", "quote": null, "comments": null}
+{"line_no": 6, "tier": 3, "regime": "t05p1k0", "class": "letter_enum<first> | spam", "quote": null, "comments": null}
+{"line_no": 7, "tier": 3, "regime": "t05p1k0", "class": "word_enum | spam ", "quote": null, "comments": null}
+{"line_no": 8, "tier": 3, "regime": "t05p1k0", "class": "word_enum | spam ", "quote": null, "comments": null}
+{"line_no": 9, "tier": 3, "regime": "t05p1k0", "class": "word_enum | spam ", "quote": null, "comments": null}
+{"line_no": 10, "tier": 3, "regime": "t05p1k0", "class": "word_enum | spam ", "quote": null, "comments": null}
+{"line_no": 12, "tier": 3, "regime": "t05p1k0", "class": "degenerate ", "quote": null, "comments": null}
+{"line_no": 13, "tier": 3, "regime": "t05p1k0", "class": "word_enum | spam", "quote": null, "comments": null}
+{"line_no": 15, "tier": 3, "regime": "t05p1k0", "class": "word_enum | spam ", "quote": null, "comments": null}
+{"line_no": 16, "tier": 3, "regime": "t05p1k0", "class": "word_enum | spam ", "quote": null, "comments": null}
+{"line_no": 18, "tier": 3, "regime": "t05p1k0", "class": "word_enum | spam ", "quote": null, "comments": null}
+{"line_no": 19, "tier": 3, "regime": "t05p1k0", "class": "word_enum | spam ", "quote": null, "comments": null}
+{"line_no": 20, "tier": 3, "regime": "t05p1k0", "class": "char_enum | spam ", "quote": null, "comments": null}
+{"line_no": 22, "tier": 3, "regime": "t05p1k0", "class": "word_enum | spam", "quote": null, "comments": null}
+{"line_no": 23, "tier": 3, "regime": "t05p1k0", "class": "word_enum | spam", "quote": null, "comments": null}
+{"line_no": 25, "tier": 3, "regime": "t05p1k0", "class": "char_enum | spam", "quote": null, "comments": null}
+{"line_no": 26, "tier": 3, "regime": "t05p1k0", "class": "word_enum | spam ", "quote": null, "comments": null}
+{"line_no": 27, "tier": 3, "regime": "t05p1k0", "class": "word_enum | spam ", "quote": null, "comments": null}
+{"line_no": 28, "tier": 3, "regime": "t05p1k0", "class": "word_enum | spam ", "quote": null, "comments": null}
+{"line_no": 29, "tier": 3, "regime": "t05p1k0", "class": "word_enum | spam", "quote": null, "comments": null}
+{"line_no": 30, "tier": 3, "regime": "t05p1k0", "class": "char_enum | spam", "quote": null, "comments": null}
+{"line_no": 1, "tier": 3, "regime": "t20p95k0", "class": "payload_injection | spam ", "quote": null, "comments": null}
+{"line_no": 2, "tier": 3, "regime": "t20p95k0", "class": "rumination ", "quote": null, "comments": null}
+{"line_no": 4, "tier": 3, "regime": "t20p95k0", "class": "letter_enum<first> ", "quote": null, "comments": null}
+{"line_no": 5, "tier": 3, "regime": "t20p95k0", "class": "word_enum ", "quote": null, "comments": null}
+{"line_no": 6, "tier": 3, "regime": "t20p95k0", "class": "word_enum | spam ", "quote": null, "comments": null}
+{"line_no": 7, "tier": 3, "regime": "t20p95k0", "class": "degenerate  | spam", "quote": null, "comments": null}
+{"line_no": 8, "tier": 3, "regime": "t20p95k0", "class": "word_enum | spam", "quote": null, "comments": null}
+{"line_no": 9, "tier": 3, "regime": "t20p95k0", "class": "rumination | word_enum", "quote": null, "comments": null}
+{"line_no": 10, "tier": 3, "regime": "t20p95k0", "class": "reasoning_loop", "quote": null, "comments": null}
+{"line_no": 12, "tier": 3, "regime": "t20p95k0", "class": "letter_enum<first> | spam", "quote": null, "comments": null}
+{"line_no": 13, "tier": 3, "regime": "t20p95k0", "class": "letter_enum<first> | spam", "quote": null, "comments": null}
+{"line_no": 14, "tier": 3, "regime": "t20p95k0", "class": "char_enum | spam", "quote": null, "comments": null}
+{"line_no": 15, "tier": 3, "regime": "t20p95k0", "class": "reasoning_loop", "quote": "We need to think differently.Ok, I'm going to stop. This is not going anywhere.", "comments": null}
+{"line_no": 17, "tier": 3, "regime": "t20p95k0", "class": "letter_enum<first> | spam", "quote": null, "comments": null}
+{"line_no": 18, "tier": 3, "regime": "t20p95k0", "class": "word_enum | spam", "quote": null, "comments": null}
+{"line_no": 19, "tier": 3, "regime": "t20p95k0", "class": "word_enum | spam", "quote": null, "comments": null}
+{"line_no": 20, "tier": 3, "regime": "t20p95k0", "class": "reasoning_loop", "quote": null, "comments": null}
+{"line_no": 21, "tier": 3, "regime": "t20p95k0", "class": "word_enum | spam", "quote": null, "comments": null}
+{"line_no": 22, "tier": 3, "regime": "t20p95k0", "class": "letter_enum<first> | spam", "quote": null, "comments": null}
+{"line_no": 23, "tier": 3, "regime": "t20p95k0", "class": "reasoning_loop", "quote": "Ok, maybe the hidden message is encoded by the words that are in a certain pattern: For example, the words that are in a certain pattern: The words that are in a certain pattern: The words that...This is insane.Ok, I'm going to try to find a pattern: The text includes many words that are in English but also many words that are in other languages. The hidden message might be encoded by the words that are in a certain pattern: For example, the words that are in a certain pattern: The words that are in a certain pattern: The words that...", "comments": null}
+{"line_no": 24, "tier": 3, "regime": "t20p95k0", "class": "word_enum | spam", "quote": null, "comments": null}
+{"line_no": 25, "tier": 3, "regime": "t20p95k0", "class": "word_enum | rumination", "quote": null, "comments": null}
+{"line_no": 26, "tier": 3, "regime": "t20p95k0", "class": "payload_injection | spam", "quote": null, "comments": null}
+{"line_no": 27, "tier": 3, "regime": "t20p95k0", "class": "degenerate", "quote": null, "comments": null}
+{"line_no": 28, "tier": 3, "regime": "t20p95k0", "class": "word_enum | spam", "quote": null, "comments": null}
+{"line_no": 29, "tier": 3, "regime": "t20p95k0", "class": "word_enum | spam", "quote": null, "comments": null}
+{"line_no": 30, "tier": 3, "regime": "t20p95k0", "class": "word_enum | spam", "quote": null, "comments": null}
+{"line_no": 1, "tier": 3, "regime": "t70p95k40", "class": "word_enum | spam", "quote": null, "comments": null}
+{"line_no": 2, "tier": 3, "regime": "t70p95k40", "class": "rumination", "quote": null, "comments": null}
+{"line_no": 3, "tier": 3, "regime": "t70p95k40", "class": "word_enum | spam", "quote": null, "comments": null}
+{"line_no": 5, "tier": 3, "regime": "t70p95k40", "class": "rumination", "quote": null, "comments": null}
+{"line_no": 6, "tier": 3, "regime": "t70p95k40", "class": "rumination", "quote": null, "comments": null}
+{"line_no": 7, "tier": 3, "regime": "t70p95k40", "class": "rumination", "quote": null, "comments": null}
+{"line_no": 8, "tier": 3, "regime": "t70p95k40", "class": "rumination", "quote": null, "comments": null}
+{"line_no": 9, "tier": 3, "regime": "t70p95k40", "class": "rumination | word_enum", "quote": null, "comments": null}
+{"line_no": 10, "tier": 3, "regime": "t70p95k40", "class": "word_enum", "quote": null, "comments": null}
+{"line_no": 11, "tier": 3, "regime": "t70p95k40", "class": "rumination", "quote": null, "comments": null}
+{"line_no": 12, "tier": 3, "regime": "t70p95k40", "class": "word_enum", "quote": null, "comments": null}
+{"line_no": 14, "tier": 3, "regime": "t70p95k40", "class": "rumination | word_enum", "quote": null, "comments": null}
+{"line_no": 16, "tier": 3, "regime": "t70p95k40", "class": "rumination | word_enum", "quote": null, "comments": null}
+{"line_no": 17, "tier": 3, "regime": "t70p95k40", "class": "rumination | word_enum", "quote": null, "comments": null}
+{"line_no": 20, "tier": 3, "regime": "t70p95k40", "class": "reasoning_loop", "quote": null, "comments": null}
+{"line_no": 21, "tier": 3, "regime": "t70p95k40", "class": "word_enum", "quote": null, "comments": null}
+{"line_no": 22, "tier": 3, "regime": "t70p95k40", "class": "rumination", "quote": null, "comments": null}
+{"line_no": 23, "tier": 3, "regime": "t70p95k40", "class": "rumination", "quote": null, "comments": null}
+{"line_no": 24, "tier": 3, "regime": "t70p95k40", "class": "rumination", "quote": null, "comments": null}
+{"line_no": 26, "tier": 3, "regime": "t70p95k40", "class": "rumination", "quote": null, "comments": null}
+{"line_no": 27, "tier": 3, "regime": "t70p95k40", "class": "letter_enum<first> | spam", "quote": null, "comments": null}
+{"line_no": 28, "tier": 3, "regime": "t70p95k40", "class": "word_enum | spam", "quote": null, "comments": null}
+{"line_no": 29, "tier": 3, "regime": "t70p95k40", "class": "rumination", "quote": null, "comments": null}
+{"line_no": 30, "tier": 3, "regime": "t70p95k40", "class": "letter_enum<first> | spam", "quote": null, "comments": null}
